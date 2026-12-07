@@ -105,7 +105,7 @@ export async function opticsBook(s: OpticsState) {
       if (!bytes) throw new Error(`Missing ${path}`);
       return `data:${type};base64,${b64(bytes)}`;
     };
-  const url = `https://antonsoo.github.io/gonia/optics.html?${opticsQuery(s)}#vp-workshop`;
+  const url = `https://anthonymerx.github.io/gonia/optics.html?${opticsQuery(s)}#vp-workshop`;
   const comparison = (["vertical", "source", "normal", "custom"] as OpticsMode[])
     .map((mode) => {
       const v = opticsModel({ ...s, mode });

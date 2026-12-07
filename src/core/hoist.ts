@@ -95,7 +95,7 @@ export function parseHoist(query: string): { state: HoistState; invalid: boolean
   return { state: invalid ? { ...HOIST_DEFAULT } : (candidate as HoistState), invalid };
 }
 export const HOIST_NOTICE =
-  "Code and original diagrams: PolyForm-Noncommercial-1.0.0. Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/antonsoo/gonia).";
+  "Code and original diagrams: PolyForm-Noncommercial-1.0.0. Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/anthonymerx/gonia).";
 export function hoistJson(s: HoistState): string {
   return `${JSON.stringify({ format: "gonia-hoist-v2", notice: HOIST_NOTICE, state: s }, null, 2)}\n`;
 }

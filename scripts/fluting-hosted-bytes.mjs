@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/gonia/",
+const base = process.argv[2] ?? "https://anthonymerx.github.io/gonia/",
   output = process.argv[3] ?? "/tmp/gonia-fluting-hosted/bytes.json";
 async function walk(dir) {
   const rows = await readdir(dir, { withFileTypes: true });

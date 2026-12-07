@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 import { readFile, writeFile } from "node:fs/promises";
 import { chromium, firefox } from "playwright";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/gonia/";
+const base = process.argv[2] ?? "https://anthonymerx.github.io/gonia/";
 const output = process.argv[3] ?? "docs/hosted-review.json";
 const reference = await readFile(new URL("../examples/widened-metope.html", import.meta.url));
 const report = { url: base, checkedAt: new Date().toISOString(), configurations: [] };

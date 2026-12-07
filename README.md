@@ -2,44 +2,44 @@
 
 **Measured experiments in ancient architecture, with Greek words, Latin instructions, Akkadian measurements and the printed evidence.**
 
-[Live workshop](https://antonsoo.github.io/gonia/) · [PolyForm Noncommercial license](LICENSE)
+[Live workshop](https://anthonymerx.github.io/gonia/) · [PolyForm Noncommercial license](LICENSE)
 
 Fifteen problems you can inspect and measure:
-- [The arch and the pier](https://antonsoo.github.io/gonia/arch.html#ar-bench):
+- [The arch and the pier](https://anthonymerx.github.io/gonia/arch.html#ar-bench):
   can every contact fit while friction still fails? Test the joints and bases separately.
-- [The Doric corner](https://antonsoo.github.io/gonia/): which alignment gives
+- [The Doric corner](https://anthonymerx.github.io/gonia/): which alignment gives
   way when columns and a triglyph frieze meet at a corner?
-- [The space between columns](https://antonsoo.github.io/gonia/spacing.html):
+- [The space between columns](https://anthonymerx.github.io/gonia/spacing.html):
   why does Vitruvius leave a wider opening in the middle of an eustyle front?
-- [The curve inside the taper](https://antonsoo.github.io/gonia/entasis.html):
+- [The curve inside the taper](https://anthonymerx.github.io/gonia/entasis.html):
   how do Penrose's measured Parthenon offsets differ from a straight taper,
   a circle and his hyperbola predictions?
-- [The cut inside a column](https://antonsoo.github.io/gonia/fluting.html):
+- [The cut inside a column](https://anthonymerx.github.io/gonia/fluting.html):
   why does a right-angle tool fit one prescribed flute but miss the other?
-- [The compass changes centre](https://antonsoo.github.io/gonia/volute.html):
+- [The compass changes centre](https://anthonymerx.github.io/gonia/volute.html):
   can twelve circular arcs reach an Ionic volute's eye without turning in the
   same direction at every join? Draw your sequence, then inspect the source.
-- [Before the column stood](https://antonsoo.github.io/gonia/transport.html):
+- [Before the column stood](https://anthonymerx.github.io/gonia/transport.html):
   how can wheels carry a rectangular stone, and why does a geometric fit fail
   to explain a reported failed journey?
-- [The row that is not there](https://antonsoo.github.io/gonia/colonnade.html):
+- [The row that is not there](https://anthonymerx.github.io/gonia/colonnade.html):
   what happens to a temple's surrounding passage when an inner colonnade is
   omitted, and why do the text and apparatus disagree about the count?
-- [Twelve points. Two theatres.](https://antonsoo.github.io/gonia/theatre.html):
+- [Twelve points. Two theatres.](https://anthonymerx.github.io/gonia/theatre.html):
   how can three squares produce a larger orchestra and a shallower stage than
   four triangles drawn in the same starting circle?
-- **[Thirteen vessels. Seven notes.](https://antonsoo.github.io/gonia/echea.html)**
+- **[Thirteen vessels. Seven notes.](https://anthonymerx.github.io/gonia/echea.html)**
   Why does Vitruvius's pitch row turn upward on its way to the theatre's centre?
 
-- [Where you tie the rope](https://antonsoo.github.io/gonia/hoist.html):
+- [Where you tie the rope](https://anthonymerx.github.io/gonia/hoist.html):
   how does moving one tied end change the lift, with every wheel retained?
-- [One twelfth, seen from where?](https://antonsoo.github.io/gonia/optics.html):
+- [One twelfth, seen from where?](https://anthonymerx.github.io/gonia/optics.html):
   does the same forward lean face every observer squarely?
-- [Eight channels. One revolution.](https://antonsoo.github.io/gonia/screw.html):
+- [Eight channels. One revolution.](https://anthonymerx.github.io/gonia/screw.html):
   how does Vitruvius’s square grid become a spiral, and what makes its water stay inside?
-- [Seven names, one uneven obol](https://antonsoo.github.io/gonia/ledger.html#lg-workshop):
+- [Seven names, one uneven obol](https://anthonymerx.github.io/gonia/ledger.html#lg-workshop):
   can a correct total recover the payments beside seven column-fluters’ names?
-- **[A tower between two sources](https://antonsoo.github.io/gonia/babylon.html#bb-bench)**: how do a missing numerical
+- **[A tower between two sources](https://anthonymerx.github.io/gonia/babylon.html#bb-bench)**: how do a missing numerical
   row and a carved image produce different projections of Babylon’s Etemenanki?
 
 A regular row of columns and a regular triglyph frieze cannot both keep their
@@ -54,7 +54,7 @@ of a Greek temple and to Vitruvius's account of the difficulty.
 
 ![A fitted arch whose base resultants fall outside the piers](docs/assets/arch-desktop.png)
 
-The [arch workshop](https://antonsoo.github.io/gonia/arch.html#ar-bench) starts
+The [arch workshop](https://anthonymerx.github.io/gonia/arch.html#ar-bench) starts
 with an uncomfortable result: every joint contact fits, yet no choice of arch
 force fits the selected pier bases. Widen each base from 0.5 to 1 half-span;
 the existing trial then fits both checks while pier weight stays the same.
@@ -88,7 +88,7 @@ older transfer. [Transfer and publication audit](docs/arch-transfer-audit.md).
 
 ### Can another path need less friction?
 
-[Search across every force and bearing position](https://antonsoo.github.io/gonia/arch.html#ar-threshold).
+[Search across every force and bearing position](https://anthonymerx.github.io/gonia/arch.html#ar-threshold).
 The new comparison finds a numerical transition bracket separately for the arch
 joints and for the arch with its bases. Draw a witness at the feasible upper
 bound, then try the nearby failing coefficient. The force-versus-friction graph
@@ -175,7 +175,7 @@ remain unverified.
 
 ![Twelve compass centres, a completed Ionic scroll and the local tangent intervention](docs/assets/volute-desktop.png)
 
-Open the [compass desk](https://antonsoo.github.io/gonia/volute.html), or choose
+Open the [compass desk](https://anthonymerx.github.io/gonia/volute.html), or choose
 **Ionic volute** from the root workshop. The [publication record](docs/volute-publication.md)
 records pushed source, canonical public bytes, actual downloads and offline
 behavior separately from the earlier [local review](docs/volute-review.md).
@@ -210,7 +210,7 @@ Decompress the HTML before opening it.
 
 ## A tower between two sources
 
-Open the [Babylon workshop](https://antonsoo.github.io/gonia/babylon.html?supplied=0&selected=5&page=scheil-300#bb-bench),
+Open the [Babylon workshop](https://anthonymerx.github.io/gonia/babylon.html?supplied=0&selected=5&page=scheil-300#bb-bench),
 or use **Babylon** in the main workshop's navigation. The
 [publication record](docs/babylon-publication.md) separates the pushed source,
 public file identities, actual public downloads and offline behavior.
@@ -244,7 +244,7 @@ objects, a missing textual row, and a modern projection remain separate claims.
 
 ## The names behind the flutes
 
-Open the [building-accounts room](https://antonsoo.github.io/gonia/ledger.html#lg-workshop),
+Open the [building-accounts room](https://anthonymerx.github.io/gonia/ledger.html#lg-workshop),
 or use `/gonia/ledger.html` in the local development or production preview.
 Two entries in the Erechtheion building accounts, 408/7 BCE, name the same
 seven people. Their edited amounts sum to 90 and 100 drachmas. In each entry,
@@ -277,7 +277,7 @@ browser history preserve the entry, allocation, selected name and reveal state.
 
 ## Build a water screw from the words
 
-[Unroll the shaft and follow one bucket](https://antonsoo.github.io/gonia/screw.html).
+[Unroll the shaft and follow one bucket](https://anthonymerx.github.io/gonia/screw.html).
 Six construction steps distinguish one blade's full pitch from eight blade starts.
 Compare the sixteen-digit source foot with a twelve-part reading, alter pitch and
 slope, and see where retained water stops touching the shaft or disappears.
@@ -300,7 +300,7 @@ physical assembly has not been tested.
 
 ## Try it
 
-Open the [widened-metope example](https://antonsoo.github.io/gonia/?b=2.00&t=widen#workshop).
+Open the [widened-metope example](https://anthonymerx.github.io/gonia/?b=2.00&t=widen#workshop).
 The first panel is 2 triglyph widths wide; ordinary panels are 1.5. Choose
 **Contract the end bay**: the panels become equal, while the first column bay
 shrinks from 5 to 4.5. The corner triglyph remains 0.5 widths off its column axis.
@@ -319,7 +319,7 @@ the front elevation hides.
 
 ## Keep the inclination; move the eye
 
-[Open the viewpoint experiment](https://antonsoo.github.io/gonia/optics.html?d=300&h=120&e=16&l=40&a=48&mode=source&read=4#vp-workshop).
+[Open the viewpoint experiment](https://anthonymerx.github.io/gonia/optics.html?d=300&h=120&e=16&l=40&a=48&mode=source&read=4#vp-workshop).
 Vitruvius III.5.13 prescribes a forward inclination by one twelfth of a
 member's height. The new room asks which chosen observer that fixed lean faces
 squarely. At a 12 m face centre and 1.6 m eye, equal endpoint rays occur at
@@ -347,7 +347,7 @@ The published edition has [separate source, 91-file canonical and public-browser
 
 ## Lift the load; keep the wheels
 
-The new [hoist room](https://antonsoo.github.io/gonia/hoist.html#hw-workshop) follows Vitruvius X.2.1–3.
+The new [hoist room](https://anthonymerx.github.io/gonia/hoist.html#hw-workshop) follows Vitruvius X.2.1–3.
 Move the tied end from the lower block to the fixed support while keeping the
 same wheels: three upward tensions become two, or five become four. The latter
 routes are explicitly your alterations. The source supplies the route and
@@ -404,7 +404,7 @@ The earlier nine-room publication record is retained. [Publication evidence](doc
 
 ## Place and hear the sounding vessels
 
-[Open the sounding-vessel workshop](https://antonsoo.github.io/gonia/echea.html#ec-workshop).
+[Open the sounding-vessel workshop](https://anthonymerx.github.io/gonia/echea.html#ec-workshop).
 The earlier eight-room publication has a retained 72-file identity record; Chromium and Firefox checks cover desktop and phone controls,
 audio downloads, saved readings and navigation through that edition offline.
 [Public review](docs/echea-hosted.json) · [Model and review](docs/echea-review.md).
@@ -439,7 +439,7 @@ to reproduce an ancient vessel or improve a theatre's acoustics.
 
 ## Move the compass; change the orchestra
 
-Open the [theatre drawing room](https://antonsoo.github.io/gonia/theatre.html).
+Open the [theatre drawing room](https://anthonymerx.github.io/gonia/theatre.html).
 Follow five construction stages in Vitruvius V.6–7. Trace the Roman triangles
 and Greek squares, place the two stage lines, and move the Greek compass from
 the centre to the opposite ends of the diameter. The lower arcs have radius
@@ -476,7 +476,7 @@ illustrative. Areas predict no audience capacity, acoustics or structural safety
 
 ## Omit a colonnade; keep the temple's breadth
 
-Open the [temple-plan room](https://antonsoo.github.io/gonia/colonnade.html).
+Open the [temple-plan room](https://anthonymerx.github.io/gonia/colonnade.html).
 [Original review](docs/colonnade-review.md) · [Current publication evidence](docs/theatre-review.md).
 
 ![The omitted inner colonnade, its counted positions and the retained outer ring](docs/assets/colonnade-1440-workshop.png)
@@ -517,7 +517,7 @@ capacity, structural adequacy, price or measured Magnesia reconstruction.
 
 ## Change the entrance
 
-Open the [six-column eustyle front](https://antonsoo.github.io/gonia/spacing.html?system=eustyle&n=6&hold=front&front=18&centre=wide#spacing-workshop).
+Open the [six-column eustyle front](https://anthonymerx.github.io/gonia/spacing.html?system=eustyle&n=6&hold=front&front=18&centre=wide#spacing-workshop).
 Its six columns, four ordinary gaps and central opening add up to eighteen
 lower diameters: `6 + 4 × 2.25 + 3 = 18`. At an 18-metre front, each lower
 diameter is therefore 1 metre.
@@ -551,7 +551,7 @@ The model omits structural loads, entasis and measured base/capital profiles.
 
 ## Inspect a measured column edge
 
-Open [the entasis workshop](https://antonsoo.github.io/gonia/entasis.html).
+Open [the entasis workshop](https://anthonymerx.github.io/gonia/entasis.html).
 The Parthenon edge is drawn at equal horizontal and vertical scales. Beside it,
 a second drawing subtracts the straight endpoint taper and enlarges the small
 outward departures. Select one of five printed heights to connect the point,
@@ -587,7 +587,7 @@ A [saved circle comparison](examples/entasis-circle-reading.html.gz) and its
 
 ## Take a carving template to paper
 
-Open [the flute workshop](https://antonsoo.github.io/gonia/fluting.html#fluting-workshop).
+Open [the flute workshop](https://anthonymerx.github.io/gonia/fluting.html#fluting-workshop).
 Keep a groove 100 mm wide, and move the corner of a right-angle tool along it.
 The Doric square-and-compass construction gives a quarter-circle hollow;
 Vitruvius's Ionic moving-square test is consistent with a semicircle.
@@ -617,7 +617,7 @@ scaling remains unverified; the generated PDF's bar measures 24.999824 mm.
 
 ## Why 135 degrees from one arc, but 45 from the other?
 
-Open [the two-segment comparison](https://antonsoo.github.io/gonia/fluting.html#segment-study).
+Open [the two-segment comparison](https://anthonymerx.github.io/gonia/fluting.html#segment-study).
 The same chord divides one circle into two regions. Move P in the hollow and
 Q on the other arc. Green identifies the region containing the point; orange
 marks the arc facing it. In the Doric circle, P keeps 135 degrees and Q keeps
@@ -643,7 +643,7 @@ reviewed earlier edition.
 
 ## Before the column stood
 
-[Roll the stone](https://antonsoo.github.io/gonia/transport.html#transport-workshop).
+[Roll the stone](https://anthonymerx.github.io/gonia/transport.html#transport-workshop).
 Compare a circular shaft, a bare rectangular stone and a stone turning inside
 wheels. The end view follows the centre while the road ruler moves beneath it.
 The height graph exposes the difference between rolling on a circle and tipping
@@ -661,7 +661,7 @@ are chosen. Try a wheel that is too small: it clears at 0° and 90° but interse
 the road in between. The red region shows the obstruction instead of presenting
 that attempted motion as physically possible.
 
-[Paconius's reported dimensions](https://antonsoo.github.io/gonia/transport.html?kind=wheels&w=8&h=6&r=7.5&angle=53&unit=feet&page=231#transport-workshop)
+[Paconius's reported dimensions](https://anthonymerx.github.io/gonia/transport.html?kind=wheels&w=8&h=6&r=7.5&angle=53&unit=feet&page=231#transport-workshop)
 give an 8 × 6 end section, a five-foot half-diagonal and a 7½-foot wheel radius
 under the stated diameter/axis readings. The resulting 2½ source feet of
 clearance do not explain why, according to Vitruvius, the rope-driven machine
@@ -705,7 +705,7 @@ source, print and clean-install evidence. Try the actual [saved reading](example
 Node 24 or newer:
 
 ```sh
-git clone https://github.com/antonsoo/gonia.git
+git clone https://github.com/anthonymerx/gonia.git
 cd gonia && npm ci
 npm run dev
 ```
@@ -826,7 +826,7 @@ It serves `dist/` itself and writes its screenshots and saved documents beside
 the requested report.
 
 [Contributing](CONTRIBUTING.md) explains the source and review standards.
-New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`dcc8866`](https://github.com/antonsoo/gonia/tree/dcc8866) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
+New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`dcc8866`](https://github.com/anthonymerx/gonia/tree/dcc8866) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
 Code, original drawings and translations: [PolyForm Noncommercial 1.0.0](LICENSE), Anthony Mercer, 2026.
 Source scans and fonts have the terms described in [THIRD_PARTY.md](THIRD_PARTY.md).

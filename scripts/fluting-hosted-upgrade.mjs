@@ -15,7 +15,7 @@ if (!/^[a-f0-9]{64}$/.test(oldEdition ?? ""))
     "Supply the current old edition digest; send Enter only after the new public bytes match the build.",
   );
 await mkdir(path.dirname(output), { recursive: true });
-const base = "https://antonsoo.github.io/gonia/",
+const base = "https://anthonymerx.github.io/gonia/",
   fixtures = [];
 const report = {
   startedAt: new Date().toISOString(),

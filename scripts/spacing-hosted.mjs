@@ -5,7 +5,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { chromium, firefox } from "playwright";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/gonia/";
+const base = process.argv[2] ?? "https://anthonymerx.github.io/gonia/";
 const output = process.argv[3] ?? "/tmp/gonia-hosted-spacing/review.json";
 await mkdir(path.dirname(output), { recursive: true });
 const reviewed = await readFile("examples/eustyle-altered-reading.html");

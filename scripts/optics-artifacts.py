@@ -3,7 +3,7 @@ import base64, csv, hashlib, json, math, re, subprocess, sys, unicodedata
 from pathlib import Path
 from xml.etree import ElementTree as ET
 root=Path(sys.argv[1]);repo=Path(__file__).resolve().parents[1]
-NOTICE='Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/antonsoo/gonia)'
+NOTICE='Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/anthonymerx/gonia)'
 manifest=json.loads((repo/'public/sources/optics/manifest.json').read_text())
 fields=json.loads(subprocess.check_output(['node','--import','tsx','--input-type=module','-e',"import {opticsPassages} from './src/optics-content.ts'; console.log(JSON.stringify(opticsPassages.flatMap(p=>[p.latin,p.english,p.note,...p.words.flatMap(w=>[w.word,w.gloss,w.note,...(w.greek?[w.greek]:[])])])));"],cwd=repo))
 def norm(s):return re.sub(r'\s+',' ',unicodedata.normalize('NFKC',s)).strip()

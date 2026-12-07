@@ -6,7 +6,7 @@ import path from "node:path";
 import { gunzipSync } from "node:zlib";
 import { chromium, firefox } from "playwright";
 
-const base = process.argv[2] ?? "https://antonsoo.github.io/gonia/";
+const base = process.argv[2] ?? "https://anthonymerx.github.io/gonia/";
 const output = process.argv[3] ?? "/tmp/gonia-hosted-entasis/review.json";
 await mkdir(path.dirname(output), { recursive: true });
 const reviewed = gunzipSync(await readFile("examples/entasis-circle-reading.html.gz"));
