@@ -507,6 +507,7 @@ Save all 76 potential ring positions as CSV, including present/omitted flags,
 or save an illustrated reading with both arrangements, fonts, licenses and
 all five complete source images embedded and verified by SHA-256.
 [Offline HTML reading](examples/colonnade-reading.html) ·
+[Reopen these settings](https://anthonymerx.github.io/gonia/colonnade.html?kind=pseudo&gap=2.25&part=inner&ring=inner&count=34&source=apparatus&word=5#col-workshop) ·
 [Printable PDF](examples/colonnade-reading.pdf) ·
 [Coordinates](examples/colonnade.csv) ·
 [Model and source decisions](docs/colonnade-model.md).

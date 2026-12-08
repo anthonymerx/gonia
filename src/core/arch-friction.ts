@@ -102,7 +102,7 @@ export function frictionThresholdCsv(s: ArchState): string {
       r.kind === "bracket" ? r.witness.bearing : "",
       r.kind === "bracket" ? r.lowerConstraint : "",
       r.kind === "bracket" ? r.upperConstraint : "",
-      "Modern symmetric 13-block model; numerical search over 0 <= mu <= 2; tolerance 0.000001. Code and original diagrams: PolyForm-Noncommercial-1.0.0. Required Notice: Copyright (c) 2026 Anthony Mercer (https://github.com/anthonymerx/gonia).",
+      "Modern symmetric 13-block model; numerical search over 0 <= mu <= 2; tolerance 0.000001. Code and original diagrams: PolyForm-Noncommercial-1.0.0. Required Notice: Copyright (c) 2026-2027 Anthony Mercer (https://github.com/anthonymerx/gonia).",
     ]);
   }
   return rows
