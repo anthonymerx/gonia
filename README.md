@@ -829,7 +829,7 @@ the requested report.
 [Contributing](CONTRIBUTING.md) explains the source and review standards.
 New versions are released under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose, including personal study, teaching and research, and for use by charities, schools, universities, research organizations and government institutions. Commercial use needs written permission from Anthony Mercer (anthony@praviel.com). Versions up to commit [`dcc8866`](https://github.com/anthonymerx/gonia/tree/dcc8866) (2026-11-01) were released under the MIT License, and copies of those versions keep it.
 
-Code, original drawings and translations: [PolyForm Noncommercial 1.0.0](LICENSE), Anthony Mercer, 2026.
+Code, original drawings and translations: [PolyForm Noncommercial 1.0.0](LICENSE), Anthony Mercer, 2026-2027.
 Source scans and fonts have the terms described in [THIRD_PARTY.md](THIRD_PARTY.md).
 
 The [retained-source development review](docs/source-json-development.md) records

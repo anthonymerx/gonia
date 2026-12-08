@@ -219,7 +219,7 @@ provided the scans. [Source identities and decisions](docs/fluting-sources.md)
 record the full PDFs, exact image hashes, page mapping and editorial brackets.
 The short Greek transcription was also checked against Perseus's Bywater TEI
 (CC BY-SA 4.0); that complete digital text is not bundled. All new English
-translations, grammar notes and geometric drawings are PolyForm Noncommercial, Anthony Mercer, 2026.
+translations, grammar notes and geometric drawings are PolyForm Noncommercial, Anthony Mercer, 2026-2027.
 The standalone HTML reading embeds Noto Serif and IBM Plex Sans with their
 complete OFL copyright and license notices inside the file.
 
@@ -232,7 +232,7 @@ made the modern Latin translation. [The source note](docs/segments-sources.md)
 records the original PDF identity, page mapping, transcription and the
 distinction between the angle in a segment and the angle of a segment.
 New comparison drawings, English, explanations and code are PolyForm Noncommercial,
-Anthony Mercer, 2026.
+Anthony Mercer, 2026-2027.
 
 ## Sounding vessels
 
@@ -244,7 +244,7 @@ mapping, rendering settings and SHA-256 hashes. The
 decisions. All five pages were visually inspected.
 
 New English translations, language notes, SVG drawings and sounds generated
-from the documented modern equation are PolyForm Noncommercial, Anthony Mercer, 2026. No modern
+from the documented modern equation are PolyForm Noncommercial, Anthony Mercer, 2026-2027. No modern
 research illustration, modern translation or instrument recording is bundled.
 Saved readings embed the existing Noto Serif and IBM Plex font bytes with
 their full OFL notices.
@@ -255,7 +255,7 @@ their full OFL notices.
 1912 Vitruvius: title, 226–227 and 232–233. The manifest records the freshly
 verified original PDF identity, exact page mapping, render settings and hashes.
 No page is cropped or retouched. New English, Latin/Greek notes, diagrams and
-model are PolyForm Noncommercial, Anthony Mercer, 2026. The source's editorial additions remain
+model are PolyForm Noncommercial, Anthony Mercer, 2026-2027. The source's editorial additions remain
 visible. Saved readings embed the existing fonts and complete OFL notices.
 
 ## Erechtheion building accounts
@@ -279,6 +279,6 @@ aids in the app explicitly join line breaks and replace selected long vowels.
 Stephen Lambert and Robin Osborne’s modern AIO translation is linked and used
 for checking and interpretation; it is not redistributed. The museum object
 record and photograph are linked. New English explanations, the allocation
-activity and numeral outlines are PolyForm Noncommercial, Anthony Mercer, 2026. The standalone
+activity and numeral outlines are PolyForm Noncommercial, Anthony Mercer, 2026-2027. The standalone
 reading includes attribution, complete source pages and the bundled fonts’
 full OFL notices. See [source decisions](docs/ledger-model.md).
