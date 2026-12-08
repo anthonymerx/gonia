@@ -8,8 +8,9 @@ import { pathToFileURL } from "node:url";
 import AxeBuilder from "@axe-core/playwright";
 import { chromium, firefox } from "playwright";
 
-const out = path.resolve(process.argv[2] ?? "/tmp/gonia-babylon");
-const external = process.argv[3];
+const args = process.argv.slice(2).filter((arg) => arg !== "--headed-chromium");
+const out = path.resolve(args[0] ?? "/tmp/gonia-babylon");
+const external = args[1];
 if (external && (!external.startsWith("https://") || !external.endsWith("/")))
   throw new Error("Use a canonical HTTPS base ending in /.");
 await mkdir(out, { recursive: true });
@@ -177,7 +178,9 @@ for (const [name, engine] of [
   ["chromium", chromium],
   ["firefox", firefox],
 ]) {
-  const browser = await engine.launch({ headless: true });
+  const browser = await engine.launch({
+    headless: name !== "chromium" || !process.argv.includes("--headed-chromium"),
+  });
   try {
     for (const width of [1440, 375]) {
       const server = await serve(),

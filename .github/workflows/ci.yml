@@ -54,7 +54,8 @@ jobs:
       - run: node --import tsx scripts/ledger-cases.ts | python3 scripts/ledger-oracle.py /tmp/gonia-ledger
       - run: npm run verify:ledger-files -- /tmp/gonia-ledger
       - run: npm run verify:babylon
-      - run: npm run test:babylon -- /tmp/gonia-babylon
+      # The full Chromium window can render the scan on a virtual display on WSL.
+      - run: xvfb-run -a npm run test:babylon -- /tmp/gonia-babylon --headed-chromium
       - run: python3 scripts/babylon-oracle.py --browser /tmp/gonia-babylon/review.json
       - run: npm run verify:babylon-files -- /tmp/gonia-babylon
       - run: npm run test:volute -- http://127.0.0.1:4328/gonia/ /tmp/gonia-volute
