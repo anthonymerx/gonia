@@ -43,12 +43,13 @@ async function origin() {
     try {
       if (!url.pathname.startsWith("/gonia/") || file.includes(".."))
         throw new Error("Invalid path");
+      const body = await readFile(path.join("dist", file));
       response
         .writeHead(200, {
           "Content-Type": types[path.extname(file)] ?? "application/octet-stream",
           "Cache-Control": "no-store",
         })
-        .end(await readFile(path.join("dist", file)));
+        .end(body);
     } catch {
       response.writeHead(404).end();
     }

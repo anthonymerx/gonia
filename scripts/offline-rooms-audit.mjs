@@ -55,12 +55,13 @@ for (const [name, engine] of [
           new URL(req.url, "http://review").pathname.replace(/^\/gonia\//, "") || "index.html";
         try {
           if (f.includes("..")) throw Error("path");
+          const body = await readFile(path.join(root, f));
           res
             .writeHead(200, {
               "Content-Type": types[path.extname(f)] ?? "text/plain",
               "Cache-Control": "no-store",
             })
-            .end(await readFile(path.join(root, f)));
+            .end(body);
         } catch {
           res.writeHead(404).end();
         }

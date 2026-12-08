@@ -64,12 +64,13 @@ async function serve() {
       const u = new URL(req.url, "http://review"),
         f = decodeURIComponent(u.pathname).replace(/^\/gonia\//, "") || "index.html";
       if (!u.pathname.startsWith("/gonia/") || f.includes("..")) throw Error("path");
+      const body = await readFile(path.join("dist", f));
       res
         .writeHead(200, {
           "Content-Type": mime[path.extname(f)] ?? "application/octet-stream",
           "Cache-Control": "no-store",
         })
-        .end(await readFile(path.join("dist", f)));
+        .end(body);
     } catch {
       res.writeHead(404).end();
     }

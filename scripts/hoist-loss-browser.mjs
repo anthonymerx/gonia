@@ -38,12 +38,13 @@ async function serve() {
       file = decodeURIComponent(u.pathname).replace(/^\/gonia\//, "") || "index.html";
     try {
       if (!u.pathname.startsWith("/gonia/") || file.includes("..")) throw Error("path");
+      const body = await readFile(path.join("dist", file));
       res
         .writeHead(200, {
           "Content-Type": types[path.extname(file)] ?? "text/plain",
           "Cache-Control": "no-store",
         })
-        .end(await readFile(path.join("dist", file)));
+        .end(body);
     } catch {
       res.writeHead(404).end();
     }

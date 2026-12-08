@@ -55,12 +55,13 @@ async function serve() {
       const url = new URL(req.url, "http://local"),
         relative = decodeURIComponent(url.pathname).replace(/^\/gonia\//, "") || "index.html";
       if (!url.pathname.startsWith("/gonia/") || relative.includes("..")) throw Error("path");
+      const body = await readFile(path.join("dist", relative));
       res
         .writeHead(200, {
           "Content-Type": types[path.extname(relative)] ?? "text/plain",
           "Cache-Control": "no-store",
         })
-        .end(await readFile(path.join("dist", relative)));
+        .end(body);
     } catch {
       res.writeHead(404).end();
     }

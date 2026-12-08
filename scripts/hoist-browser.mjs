@@ -42,12 +42,13 @@ async function serve() {
       const url = new URL(req.url, "http://review"),
         f = decodeURIComponent(url.pathname).replace(/^\/gonia\//, "") || "index.html";
       if (!url.pathname.startsWith("/gonia/") || f.includes("..")) throw Error("path");
+      const body = await readFile(path.join("dist", f));
       res
         .writeHead(200, {
           "Content-Type": types[path.extname(f)] ?? "text/plain",
           "Cache-Control": "no-store",
         })
-        .end(await readFile(path.join("dist", f)));
+        .end(body);
     } catch {
       res.writeHead(404).end();
     }
